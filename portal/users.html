@@ -12,14 +12,132 @@
 <body>
 <div class="layout">
     <aside class="sidebar">
-        <div class="logo">We Clear Debt CRM</div>
+        <div class="logo"><img src="assets/myc-logo.png" alt="MYC" class="brand-logo"></div>
         <nav class="menu" aria-label="Portal navigation">
             <a href="dashboard.html">Dashboard</a>
             <a href="leads.html">Leads</a>
             <a href="clients.html">Clients</a>
-            <a href="#">Calendar</a>
+            <details class="menu-dropdown">
+                <summary class="menu-heading">
+                    <span aria-hidden="true">&#9881;</span> Admin
+                    <span class="menu-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="admin-menu">
+
+            <a href="#">Call Times</a>
+            <a href="#">Shifts</a>
+            <a href="#">Phones</a>
+            <a href="#">Templates</a>
+            <a href="#">Carriers</a>
+            <a href="#">Servers</a>
+            <a href="#">Conferences</a>
+            <a href="#">System Settings</a>
+            <a href="#">Screen Labels</a>
+            <a href="#">Screen Colors</a>
+            <a href="#">System Statuses</a>
+            <a href="#">Status Groups</a>
+            <a href="#">CID Groups</a>
+            <a href="#">Voicemail</a>
+            <a href="#">Audio Store</a>
+            <a href="#">Music On Hold</a>
+            <a href="#">VM Message Groups</a>
+            <a href="#">Settings Containers</a>
+            <a href="#">IP Lists</a>
+            <a href="#">Queue Groups</a>
+
+                </div>
+            </details>
+
             <a href="reports.html">Reports</a>
             <a href="users.html" class="active" aria-current="page">Users</a>
+            <a href="#">Campaigns</a>
+            <details class="menu-dropdown list-dropdown">
+                <summary class="menu-subheading">
+                    Lists
+                    <span class="menu-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="admin-menu">
+                    <a href="#">Show Lists</a>
+                    <a href="#">Add A New List</a>
+                    <a href="#">Search For A Lead</a>
+                    <a href="#">Add A New Lead</a>
+                    <a href="#">Add-Delete DNC Number</a>
+                    <a href="#">Load New Leads</a>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary class="menu-subheading">
+                    Scripts
+                    <span class="menu-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="admin-menu">
+                    <a href="#">Show Scripts</a>
+                    <a href="#">Add A New Script</a>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary class="menu-subheading">
+                    Filters
+                    <span class="menu-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="admin-menu">
+                    <a href="#">Show Filters</a>
+                    <a href="#">Add A New Filter</a>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary class="menu-subheading">
+                    Inbound
+                    <span class="menu-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="admin-menu">
+                    <div class="menu-option-group">
+                        <a href="#">Show In-Groups</a>
+                        <a href="#">Add A New In-Group</a>
+                        <a href="#">Copy In-Group</a>
+                    </div>
+                    <div class="menu-option-group">
+                        <a href="#">Show DIDs</a>
+                        <a href="#">Add A New DID</a>
+                        <a href="#">Copy DID</a>
+                    </div>
+                    <div class="menu-option-group">
+                        <a href="#">Show Call Menus</a>
+                        <a href="#">Add A New Call Menu</a>
+                        <a href="#">Copy Call Menu</a>
+                    </div>
+                    <div class="menu-option-group">
+                        <a href="#">Filter Phone Groups</a>
+                        <a href="#">Add Filter Phone Group</a>
+                        <a href="#">Add-Delete FPG Number</a>
+                    </div>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary class="menu-subheading">
+                    User Groups
+                    <span class="menu-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="admin-menu">
+                    <a href="#">Show User Groups</a>
+                    <a href="#">Add A New User Group</a>
+                    <a href="#">Group Hourly Report</a>
+                    <a href="#">Bulk Group Change</a>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary class="menu-subheading">
+                    Remote Agents
+                    <span class="menu-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="admin-menu">
+                    <a href="#">Show Remote Agents</a>
+                    <a href="#">Add New Remote Agents</a>
+                    <a href="#">Show Extension Groups</a>
+                    <a href="#">Add Extension Group</a>
+                </div>
+            </details>
+
             <a href="settings.html">Settings</a>
             <a href="#" id="logoutBtn">Logout</a>
         </nav>

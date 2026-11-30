@@ -35,6 +35,25 @@ A modern, mobile-first website for We Clear Debt, a South African debt assistanc
 1. Open `index.html` in a web browser to view the site.
 2. For development, use a local server (e.g., Live Server extension in VS Code).
 
+## Reusable website chat bot
+
+The standalone chat widget is in [chatbot-widget.css](/chatbot-widget.css) and [chatbot-widget.js](/chatbot-widget.js).
+
+Add the following to the target website's `<head>`:
+
+```html
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="/chatbot-widget.css">
+```
+
+Add this immediately before `</body>`:
+
+```html
+<script src="/chatbot-widget.js"></script>
+```
+
+Before deployment, replace the WhatsApp number, WhatsApp URL, telephone number, and visible brand name in `chatbot-widget.js` with the destination website's details.
+
 ## Customization
 
 - Update contact details in all pages.
